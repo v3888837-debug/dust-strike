@@ -1,5 +1,5 @@
 // Dust Strike — мультиплеерный сервер. Без зависимостей: node server.js
-const http=require('http'),fs=require('fs'),path=require('path'),crypto=require('crypto'),os=require('os');
+const http=require('https://dust-strike-lfci.onrender.com/'),fs=require('fs'),path=require('path'),crypto=require('crypto'),os=require('os');
 const PORT=+process.env.PORT||3000,LIMIT=20,MAXD={ak:144,usp:120,kn:200,fr:150,awp:200,sh:200};
 const MODES={dm:{n:'Deathmatch',w:['ak','usp','awp','kn','fr','fl','sm','sh']},pistol:{n:'Only Pistols',w:['usp','kn']},awp:{n:'Only AWP',w:['awp','kn']}};
 const MAPSP=[[[-44,-44],[44,44],[-44,44],[44,-44],[0,-42],[0,42],[-42,0],[42,0]],[[-24,70],[-12,70],[0,70],[12,70],[24,70],[-6,62],[6,62],[-18,-74],[-8,-74],[2,-74],[12,-74],[20,-74],[60,-30],[-65,-30],[45,40],[-40,40]]];
